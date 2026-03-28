@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🧠 Quiz Generator</h1>
+
+    <textarea id="inputText" placeholder="Paste your paragraph here..."></textarea>
+
+    <button onclick="generateQuiz()">Generate Quiz</button>
+
+    <div id="quizContainer"></div>
+
+    <button id="submitBtn" onclick="submitQuiz()" style="display:none;">Submit Quiz</button>
+
+    <h2 id="result"></h2>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
